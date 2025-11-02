@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="150dp"
+    android:viewportWidth="100"
+    android:viewportHeight="150">
+
+    <!-- צבע נייבי כהה (ניתן לשנות) -->
+    <path
+        android:name="head"
+        android:fillColor="#0D3A66"
+        android:pathData="M40,20
+                          a10,10 0 1,0 20,0
+                          a10,10 0 1,0 -20,0" />
+
+    <!-- גוף (עמוד שדרה קצר) -->
+    <path
+        android:name="torso"
+        android:fillColor="#00000000"
+        android:strokeColor="#0D3A66"
+        android:strokeWidth="8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M50,30 L50,62" />
+
+    <!-- יד אחורית (שמאלית) -->
+    <path
+        android:name="arm_back"
+        android:fillColor="#00000000"
+        android:strokeColor="#0D3A66"
+        android:strokeWidth="8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M50,40 C42,48 38,58 46,66" />
+
+    <!-- יד קדמית (ימנית) -->
+    <path
+        android:name="arm_front"
+        android:fillColor="#00000000"
+        android:strokeColor="#0D3A66"
+        android:strokeWidth="8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M50,42 C58,50 66,56 60,70" />
+
+    <!-- רגל אחורית כפופה (שמאלית) -->
+    <path
+        android:name="leg_back"
+        android:fillColor="#00000000"
+        android:strokeColor="#0D3A66"
+        android:strokeWidth="9"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M50,62 C44,86 40,100 50,112" />
+
+    <!-- רגל קדמית קדימה (ימנית) -->
+    <path
+        android:name="leg_front"
+        android:fillColor="#00000000"
+        android:strokeColor="#0D3A66"
+        android:strokeWidth="9"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M50,62 C60,86 72,98 62,112" />
+
+</vector>

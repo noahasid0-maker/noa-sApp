@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="dark_blue_text">#003366</color>
+
+    <color name="light_blue_bg">#D6EFFF</color>
+    <color name="medium_blue_progress">#2196F3</color>
+    <color name="medium_blue_progress_stroke">#2196F3</color>
+    <color name="dark_gray_text">#555555</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="white_background">#FFFFFF</color>
+    <color name="light_gray_background">#F5F5F5</color> <color name="light_blue_border">#A0D4FF</color>
+</resources>
